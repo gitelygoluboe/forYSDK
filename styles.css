@@ -1,0 +1,14 @@
+body{
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: yellow;
+    position: relative;
+}
+.play{
+    position: absolute;
+    margin-left: calc(50vw - 10vh);
+    width: 20vh;
+    height: 8vh;
+    margin-top: 80vh;
+}
